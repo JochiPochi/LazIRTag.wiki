@@ -13,3 +13,5 @@ Maybe in the future we will make an automatic tool installation script, for now,
 `sudo apt-get install arduino`
 
 To setup support for the ESP8266 follow the [Adafruit HUZZAH tutorial]( https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-arduino-ide)
+
+And for the OLED Display another [Adafruit Tutorial](https://learn.adafruit.com/monochrome-oled-breakouts/overview)
